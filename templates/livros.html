@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="d-flex justify-content-between mb-4">
+        <h2>Livros</h2>
+
+        <button class="btn btn-primary">
+            Novo Livro
+        </button>
+    </div>
+
+    <table class="table table-striped">
+
+        <thead>
+            <tr>
+                <th>ISBN</th>
+                <th>Título</th>
+                <th>Categoria</th>
+                <th>Autor</th>
+                <th>Qtd.</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>123456</td>
+                <td>Dom Casmurro</td>
+                <td>Romance</td>
+                <td>Machado de Assis</td>
+                <td>5</td>
+                <td>
+                    <button class="btn btn-warning btn-sm">Editar</button>
+                    <button class="btn btn-danger btn-sm">Excluir</button>
+                </td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+{% endblock %}

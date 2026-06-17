@@ -1,0 +1,171 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#f5f7fb;
+}
+
+/* LOGIN */
+
+.login-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0b3d91,#1f6feb);
+}
+
+.login-card{
+    background:white;
+    width:450px;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.login-card h1{
+    text-align:center;
+    color:#0b3d91;
+    margin-bottom:10px;
+}
+
+.login-card p{
+    text-align:center;
+    color:#777;
+    margin-bottom:25px;
+}
+
+.btn-login{
+    width:100%;
+    background:#0b3d91;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    color:white;
+    font-weight:bold;
+}
+
+.btn-login:hover{
+    background:#1f6feb;
+}
+
+/* DASHBOARD */
+
+.layout{
+    display:flex;
+}
+
+.sidebar{
+    width:260px;
+    min-height:100vh;
+    background:#0b3d91;
+    color:white;
+    padding:20px;
+}
+
+.sidebar h2{
+    margin-bottom:30px;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar li{
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.sidebar li:hover{
+    background:#1f6feb;
+}
+
+.content{
+    flex:1;
+    padding:30px;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.search-box{
+    width:400px;
+}
+
+.search-box input{
+    border-radius:10px;
+}
+
+.user-info{
+    font-weight:600;
+}
+
+.welcome-card{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:25px;
+}
+
+.stat-card{
+    background:white;
+    border:none;
+    border-radius:15px;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+.stat-card h2{
+    color:#0b3d91;
+}
+
+.table-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin-top:25px;
+}
+
+/* LIVROS */
+
+.book-card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+    margin-bottom:20px;
+}
+
+.book-title{
+    color:#0b3d91;
+    font-weight:bold;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    .sidebar{
+        display:none;
+    }
+
+    .content{
+        padding:15px;
+    }
+
+    .search-box{
+        width:100%;
+    }
+}

@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Login - BiblioTech
+{% endblock %}
+
+{% block content %}
+
+<div class="login-container">
+
+    <div class="login-card">
+
+        <h1>📚 BiblioTech</h1>
+
+        <p>
+            Sistema de Gestão de Biblioteca
+        </p>
+
+        <form method="POST">
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Usuário
+                </label>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Digite seu usuário"
+                >
+
+            </div>
+
+            <div class="mb-4">
+
+                <label class="form-label">
+                    Senha
+                </label>
+
+                <input
+                    type="password"
+                    class="form-control"
+                    placeholder="Digite sua senha"
+                >
+
+            </div>
+
+            <button class="btn-login">
+                Entrar
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

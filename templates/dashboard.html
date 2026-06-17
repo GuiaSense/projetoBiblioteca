@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2>📚 BiblioTech</h2>
+
+        <ul>
+            <li>Dashboard</li>
+            <li>Usuários</li>
+            <li>Livros</li>
+            <li>Empréstimos</li>
+            <li>Relatórios</li>
+            <li>Sair</li>
+        </ul>
+    </aside>
+
+    <main class="content">
+
+        <div class="topbar">
+
+            <div class="search-box">
+                <input type="text"
+                       class="form-control"
+                       placeholder="Buscar livros...">
+            </div>
+
+            <div class="user-info">
+                Bibliotecário
+            </div>
+
+        </div>
+
+        <div class="welcome-card">
+            <h1>Dashboard</h1>
+            <p>Painel administrativo da biblioteca.</p>
+        </div>
+
+        <div class="row">
+
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <h6>Total de Livros</h6>
+                    <h2>2548</h2>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <h6>Empréstimos</h6>
+                    <h2>128</h2>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <h6>Atrasados</h6>
+                    <h2>18</h2>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <h6>Usuários</h6>
+                    <h2>532</h2>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+{% endblock %}
